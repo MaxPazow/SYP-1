@@ -1,0 +1,7 @@
+{
+  "/page": "app/page.js",
+  "/breathe/page": "app/breathe/page.js",
+  "/focus/page": "app/focus/page.js",
+  "/teachings/page": "app/teachings/page.js",
+  "/settings/page": "app/settings/page.js"
+}
